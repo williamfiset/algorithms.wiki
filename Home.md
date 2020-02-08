@@ -14,12 +14,14 @@ Algorithms$ gradle build
 
 The procedure to add a new algorithm or snippet of code is:
 
-1) Identify the category folder your algorithm belongs to. For example, a matrix multiplication snippet would belong to the src/main/java/com/williamfiset/algorithms/linearalgebra folder. You may also create a new category folder if appropriate.
-2) Add the algorithm implementation to: `src/main/java/com/williamfiset/algorithms/category/FooAlgorithm.java`
-3) Add tests for FooAlgorithm in: `src/test/java/com/williamfiset/algorithms/category/FooAlgorithmTest.java`
-4) Test your algorithm thoroughly (see testing section below)
-5) Run ```gradle goJF``` to format all Java code according to Google Style Guide.
-6) Send pull request for review :open_mouth:
+1) If there doesn't already exist an issue, then file a new issue explaining the algorithm/change you want to do.
+2) Make sure the algorithm doesn't already exist! We don't want duplicate algorithms 😬
+2) Identify the category folder your algorithm belongs to. For example, a matrix multiplication snippet would belong to the src/main/java/com/williamfiset/algorithms/linearalgebra folder. You may also create a new category folder if appropriate.
+3) Add the algorithm implementation to: `src/main/java/com/williamfiset/algorithms/category/FooAlgorithm.java`
+4) Add tests for FooAlgorithm in: `src/test/java/com/williamfiset/algorithms/category/FooAlgorithmTest.java`
+5) Test your algorithm thoroughly (see testing section below)
+6) Run ```gradle goJF``` to format all Java code according to Google Style Guide.
+7) Send pull request for review :open_mouth:
 
 ### Testing
 
