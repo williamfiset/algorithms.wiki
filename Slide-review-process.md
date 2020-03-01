@@ -4,7 +4,7 @@ If you're interested in participating in the pre-recording review process for vi
 
 ## Review process
 
-My videos are recorded from an [Apple Keynote](https://www.apple.com/keynote) slide deck (you can find all my previous video slide decks [here](https://github.com/williamfiset/Algorithms/tree/master/slides)). Keynote allows [realtime collaboration](https://support.apple.com/guide/keynote/intro-to-collaboration-tan4e89e275c/mac) between multiple users using either the Keynote software on an Apple computer or via the browser on [icloud.com](https://www.icloud.com/) via Keynote on the cloud.
+My videos are recorded from an [Apple Keynote](https://www.apple.com/keynote) slide deck (you can find all my previous video slide decks [here](https://github.com/williamfiset/Algorithms/tree/master/slides)). Keynote allows [realtime collaboration](https://support.apple.com/guide/keynote/intro-to-collaboration-tan4e89e275c/mac) between multiple users using either the Keynote software on an Apple computer (typically preferred) or via the browser on [icloud.com](https://www.icloud.com/) via Keynote on the cloud for other operating systems.
 
 Whenever I have new video material I will send an email to the williamfiset-youtube mailing group asking for volunteers to take a look at the new content. In the email, I will include a link to the Keynote slide deck with collaboration enabled. After ~1 week I will disable collaboration mode and make the slide deck view only to prevent the review process from going on indefinitely. From there, I will look at all the feedback and tweak the slide deck and record the video. The overall process looks something like this:
 
