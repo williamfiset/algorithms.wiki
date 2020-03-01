@@ -16,20 +16,18 @@ Whenever I have new video material I will send an email to the williamfiset-yout
 
 ## What to look for
 
-1. Point out incorrect information on slides
-1. Fix grammar/punctuation errors
-1. Highlight areas which require extra clarity
+1. Point out incorrect information or animations in the slides.
+1. Grammar/spelling/punctuation mistakes.
+1. Highlight areas that require extra clarity.
 
 ## How to give feedback
 
-Use your best judgment on how to give feedback/edit slides, but here are some general guidelines:
+Here are some general guidelines on how to give feedback:
 
 1. The preferred way to give feedback is my adding [note comment or a text/object comment](https://raw.githubusercontent.com/williamfiset/Algorithms/master/misc/images/comment_img.png).
-1. 
+1. If the edit is small (e.g spelling, punctuation, minor animation fault, etc...) and you're certain it is correct then feel free to directly edit the slides.
+1. Do **not** remove slides, please add a comment instead.
 
+Use your best judgment on how to give feedback/edit slides, and if you have any questions feel free to reach out to me or email the google mailing group.
 
-
-
-
-**DO NOT REMOVE SLIDES**
 
