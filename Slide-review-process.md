@@ -16,12 +16,20 @@ Whenever I have new video material I will send an email to the williamfiset-yout
 
 ## What to look for
 
-Common things reviewers tend to watch out for and do:
-
 1. Point out incorrect information on slides
 1. Fix grammar/punctuation errors
 1. Highlight areas which require extra clarity
 
 ## How to give feedback
 
-comment: https://raw.githubusercontent.com/williamfiset/Algorithms/master/misc/images/comment_img.png
+Use your best judgment on how to give feedback/edit slides, but here are some general guidelines:
+
+1. The preferred way to give feedback is my adding [note comment or a text/object comment](https://raw.githubusercontent.com/williamfiset/Algorithms/master/misc/images/comment_img.png).
+1. 
+
+
+
+
+
+**DO NOT REMOVE SLIDES**
+
