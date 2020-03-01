@@ -1,17 +1,27 @@
 ## Mailing list
 
-If you're interested in participating in the pre-recording review process for videos posted to my [Youtube Channel](https://www.youtube.com/channel/UCD8yeTczadqdARzQUp29PJw), you can join the [mailing list](https://groups.google.com/forum/#!forum/williamfiset-youtube/join) for updates.
+If you're interested in participating in the pre-recording review process for videos posted to my [Youtube Channel](https://www.youtube.com/channel/UCD8yeTczadqdARzQUp29PJw), you can join the williamfiset-youtube [mailing list](https://groups.google.com/forum/#!forum/williamfiset-youtube/join) for updates.
 
 ## Review process
 
-### Prerequisites
+My videos are recorded from an [Apple Keynote](https://www.apple.com/keynote) slide deck (you can find all my previous video slide decks [here](https://github.com/williamfiset/Algorithms/tree/master/slides)). Keynote allows [realtime collaboration](https://support.apple.com/guide/keynote/intro-to-collaboration-tan4e89e275c/mac) between multiple users using either the Keynote software on an Apple computer or via the browser on [icloud.com](https://www.icloud.com/) via Keynote on the cloud.
 
-* An Apple ID and either a browser or Keynote
+Whenever I have new video material I will send an email to the williamfiset-youtube mailing group asking for volunteers to take a look at the new content. In the email, I will include a link to the Keynote slide deck with collaboration enabled. After ~1 week I will disable collaboration mode and make the slide deck view only to prevent the review process to go on indefinitely. From there I will look at all the feedback and tweak the slide deck and record the video.
 
-My videos are typically recorded from an [Apple Keynote](https://www.apple.com/keynote) slide deck (you can find all my previous video slide decks [here](https://github.com/williamfiset/Algorithms/tree/master/slides)). Keynote allows [realtime collaboration](https://support.apple.com/guide/keynote/intro-to-collaboration-tan4e89e275c/mac) between multiple users using either the Keynote software on an Apple computer or via the browser on [icloud.com](https://www.icloud.com/) via the cloud. The only prerequisite to collaborate is having an Apple Id.
+1. Receive an email about new video content for review from the mailing list.
+1. Open the keynote link shared in the email (you will need an Apple Id for this!)
+1. Add comments, make minor edits and give feedback
+1. After ~1 week collaboration mode is disabled.
+1. I incorporate all the feedback and produce a video.
 
-1) Receive an email about new video content for review from the mailing list.
-2) 
+## What to look for
 
+Common things reviewers tend to watch out for and do:
 
+1. Point out incorrect information on slides
+1. Fix grammar/punctuation errors
+1. Highlight areas which require extra clarity
 
+## How to give feedback
+
+comment: https://raw.githubusercontent.com/williamfiset/Algorithms/master/misc/images/comment_img.png
