@@ -26,7 +26,7 @@ Whenever I have new video material I will send an email to the [williamfiset-you
 
 Here are some general guidelines on how to give feedback:
 
-1. The preferred way to give feedback is by adding [note comment or a text/object comment](https://raw.githubusercontent.com/williamfiset/Algorithms/master/misc/images/comment_img.png).
+1. The preferred way to give feedback is by adding [note comment or a text/object comment](https://raw.githubusercontent.com/williamfiset/Algorithms/master/misc/images/comment_img.png) in Keynote.
 1. If the edit is small (e.g spelling, punctuation, minor animation fault, etc...) and you're **certain** it is correct then feel free to directly edit the slides.
 1. Do **not** remove slides, please add a comment instead. Adding slides is ok, but make sure to make it is obvious that it was added (e.g by adding a comment note). 
 
