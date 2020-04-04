@@ -9,7 +9,7 @@ My videos are recorded from an [Apple Keynote](https://www.apple.com/keynote) sl
 Whenever I have new video material I will send an email to the [williamfiset-youtube](https://groups.google.com/forum/#!forum/williamfiset-youtube/join) mailing group asking for volunteers to take a look at the new content. In the email, I will include a link to the Keynote slide deck with collaboration enabled. After ~1 week I will disable collaboration mode and make the slide deck view only to prevent the review process from going on indefinitely. From there, I will adjust the slide deck content based on all the feedback and record the video later that week. The overall process looks something like this:
 
 1. You receive an email about new video content from the mailing list.
-1. Follow the keynote link shared in the email (you may need an Apple Id for this!)
+1. Follow the keynote link shared in the email (you will need an Apple Id for this)
 1. Provide feedback by adding comments and making minor edits.
 1. After ~1 week collaboration mode is disabled and the review period is over.
 1. I incorporate all the feedback and produce a video.
