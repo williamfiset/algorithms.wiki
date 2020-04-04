@@ -16,7 +16,7 @@ Whenever I have new video material I will send an email to the [williamfiset-you
 
 ## What to look for
 
-1. Point out incorrect information or animations in the slides.
+1. Point out incorrect information or inaccurate animations in the slides.
 1. Grammar/spelling/punctuation mistakes.
 1. Places where extra emphasis (bold/italics/etc..) can be added (or removed for that matter).
 1. Areas that require extra clarity.
