@@ -32,6 +32,6 @@ Here are some general guidelines on how to give feedback:
 
 In general, use your best judgment on how to give feedback/edit slides. If you have any questions feel free to reach out to me or email the google mailing group.
 
-- William
+William
 
 
