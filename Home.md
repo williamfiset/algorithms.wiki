@@ -29,5 +29,5 @@ Algorithms$ ./gradlew test
 
 However, when developing you likely do not want to run all tests but only a subset of them. For example, if you want to run the FloydWarshallSolverTest.java file under [src/main/test/com/williamfiset/algorithms/graphtheory/FloydWarshallSolverTest.java](https://github.com/williamfiset/algorithms/tree/master/src/test/java/com/williamfiset/algorithms/graphtheory/FloydWarshallSolverTest.java) you can execute:
 ```bash
-Algorithms$ gradle test --tests "com.williamfiset.algorithms.graphtheory.FloydWarshallSolverTest" --info
+Algorithms$ ./gradlew test --tests "com.williamfiset.algorithms.graphtheory.FloydWarshallSolverTest" --info
 ```
