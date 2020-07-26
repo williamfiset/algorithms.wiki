@@ -24,12 +24,12 @@ The procedure to add a new algorithm or snippet of code is:
 This repository places a large emphasis on good testing practice to ensure that published algorithms are bug free and high quality. **You will not be able to submit your pull request without providing tests to prove your algorithm's functionality**. Testing is done using the [Mockito](http://site.mockito.org/) and the [Google Truth](http://google.github.io/truth) frameworks.
 
 ```bash
-Algorithms$ ./gradlew test
+Algorithms$ ./gradlew --info test
 ```
 
 However, when developing you likely do not want to run all tests but only a subset of them. For example, if you want to run the FloydWarshallSolverTest.java file under [src/main/test/com/williamfiset/algorithms/graphtheory/FloydWarshallSolverTest.java](https://github.com/williamfiset/algorithms/tree/master/src/test/java/com/williamfiset/algorithms/graphtheory/FloydWarshallSolverTest.java) you can execute:
 ```bash
-Algorithms$ ./gradlew test --tests "com.williamfiset.algorithms.graphtheory.FloydWarshallSolverTest" --info
+Algorithms$ ./gradlew test --info --tests "com.williamfiset.algorithms.graphtheory.FloydWarshallSolverTest" --info
 ```
 
 See more on gradle test filtering [here](https://docs.gradle.org/current/userguide/java_testing.html#test_filtering)
