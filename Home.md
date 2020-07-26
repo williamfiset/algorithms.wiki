@@ -31,3 +31,5 @@ However, when developing you likely do not want to run all tests but only a subs
 ```bash
 Algorithms$ ./gradlew test --tests "com.williamfiset.algorithms.graphtheory.FloydWarshallSolverTest" --info
 ```
+
+See more on gradle test filtering [here](https://docs.gradle.org/current/userguide/java_testing.html#test_filtering)
