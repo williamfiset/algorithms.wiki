@@ -12,7 +12,7 @@ The procedure to add a new algorithm or snippet of code is:
 
 1) If there doesn't already exist an issue, then file a new issue explaining the algorithm/change you want to do.
 2) Make sure the algorithm doesn't already exist! We don't want duplicate algorithms 😬
-2) Identify the category folder your algorithm belongs to. For example, a matrix multiplication snippet would belong to the src/main/java/com/williamfiset/algorithms/linearalgebra folder. You may also create a new category folder if appropriate.
+2) Identify the category folder your algorithm belongs to. For example, a matrix multiplication snippet would belong to the `src/main/java/com/williamfiset/algorithms/linearalgebra` folder. You may also create a new category folder if appropriate.
 3) Add the algorithm implementation to: `src/main/java/com/williamfiset/algorithms/category/FooAlgorithm.java`
 4) Add tests for FooAlgorithm in: `src/test/java/com/williamfiset/algorithms/category/FooAlgorithmTest.java`
 5) Test your algorithm thoroughly (see testing section below)
@@ -21,7 +21,7 @@ The procedure to add a new algorithm or snippet of code is:
 
 ### Testing
 
-This repository places a large emphasis on good testing practice to ensure that published algorithms are bug free and high quality. **You will not be able to submit your pull request without providing tests to prove your algorithm's functionality**. Testing is done using a combination of frameworks including [JUnit](http://junit.org/junit4/), [Mockito](http://site.mockito.org/) and the [Google Truth](http://google.github.io/truth) framework.
+This repository places a large emphasis on good testing practice to ensure that published algorithms are bug free and high quality. **You will not be able to submit your pull request without providing tests to prove your algorithm's functionality**. Testing is done using the [Mockito](http://site.mockito.org/) and the [Google Truth](http://google.github.io/truth) frameworks.
 
 ```bash
 Algorithms$ ./gradlew test
