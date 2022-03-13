@@ -33,3 +33,11 @@ Algorithms$ ./gradlew test --info --tests "com.williamfiset.algorithms.graphtheo
 ```
 
 See more on gradle test filtering [here](https://docs.gradle.org/current/userguide/java_testing.html#test_filtering)
+
+### The build is broken what do I do
+
+Look at the Actions tab on Github and look through the broken workflow(s) for why the build is red.
+
+Common errors:
+1. The Java formatter was not run and there are formatting diffs. Run `./gradle goJF` to resolve fix up the Java files and re-commit.
+2. Tests are broken. Run `./gradlew test` locally to identify the breaking test(s)
