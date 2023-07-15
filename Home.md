@@ -39,5 +39,5 @@ See more on gradle test filtering [here](https://docs.gradle.org/current/usergui
 Look at the Actions tab on Github and look through the broken workflow(s) for why the build is red.
 
 Common errors:
-1. The Java formatter was not run and there are formatting diffs. Run `./gradle goJF` to resolve fix up the Java files and re-commit.
+1. The Java formatter was not run and there are formatting diffs. Run `./gradlew spotlessApply` to resolve fix up the Java files and re-commit.
 2. Tests are broken. Run `./gradlew test` locally to identify the breaking test(s)
