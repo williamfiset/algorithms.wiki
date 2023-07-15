@@ -16,7 +16,7 @@ The procedure to add a new algorithm or snippet of code is:
 3) Add the algorithm implementation to: `src/main/java/com/williamfiset/algorithms/category/FooAlgorithm.java`
 4) Add tests for FooAlgorithm in: `src/test/java/com/williamfiset/algorithms/category/FooAlgorithmTest.java`
 5) Test your algorithm thoroughly (see testing section below)
-6) Run ```./gradle goJF``` to format all Java code according to Google Style Guide.
+6) Run ```./gradlew spotlessApply``` to format all Java code according to Google Style Guide.
 7) Send pull request for review :open_mouth:
 
 ### Testing
