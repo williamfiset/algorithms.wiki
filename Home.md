@@ -22,15 +22,15 @@ This repository places a large emphasis on good testing practice to ensure that 
 To run all test execute: 
 
 ```bash
-Algorithms$ bazel test //src/test/...
+bazel test //src/test/...
 ```
 
 However, when developing you likely do not want to run all tests but only a subset of them. For example, if you want to run the FloydWarshallSolverTest.java file under [src/main/test/com/williamfiset/algorithms/graphtheory/FloydWarshallSolverTest.java](https://github.com/williamfiset/algorithms/tree/master/src/test/java/com/williamfiset/algorithms/graphtheory/FloydWarshallSolverTest.java) you can execute:
 ```bash
-Algorithms$ bazel test //src/test/java/com/williamfiset/algorithms/graphtheory:FloydWarshallSolverTest
+bazel test //src/test/java/com/williamfiset/algorithms/graphtheory:FloydWarshallSolverTest
 ```
 
 You can also run all tests in a specific package:
 ```bash
-Algorithms$ bazel test //src/test/java/com/williamfiset/algorithms/graphtheory:all
+bazel test //src/test/java/com/williamfiset/algorithms/graphtheory:all
 ```
